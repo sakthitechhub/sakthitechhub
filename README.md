@@ -1,5 +1,5 @@
 
-# Hi there! 👋 I'm Your Name
+# Hi there! 👋 I'm Sakthimurugan
 
 🎓 2nd Year AI & Data Science Engineering Student
 
