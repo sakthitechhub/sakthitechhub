@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**sakthitechhub/sakthitechhub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there! 👋 I'm Your Name
 
-Here are some ideas to get you started:
+🎓 2nd Year AI & Data Science Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring AI Engineer | Data Science Enthusiast
+
+## 🚀 About Me
+- 🌱 Currently learning Python, Data Structures and Machine Learning
+- 🤖 Interested in Artificial Intelligence and Data Science
+- 📊 Exploring Data Analytics and Data Visualization
+- 🔨 Building personal projects and improving my skills
+- 🎯 Goal: Become a skilled AI/ML Engineer
+
+## 🛠️ Skills & Technologies
+- Programming: Python, C
+- Data Science: NumPy, Pandas, Matplotlib
+- Tools: Git, GitHub, VS Code
+- Currently learning: Machine Learning, SQL
+
+## 📂 My Projects
+Coming soon! Stay tuned for my projects.
+
+## 📫 Connect With Me
+- LinkedIn: Add your LinkedIn URL
+- GitHub: Add your GitHub profile URL
+
+---
+⭐ Thanks for visiting my profile!
